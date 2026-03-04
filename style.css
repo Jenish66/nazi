@@ -1,0 +1,78 @@
+::selection {
+    background-color: grey;
+    color: bisque;
+}
+
+* {
+    font-family: 'Droid Serif', serif;
+    color: #2f2f2f;
+    background-color: #f9f7f1;
+    cursor: default;
+}
+
+.info {
+    position: absolute;
+    top: 12.5%;
+    width: 65%;
+    left: 1%;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: justify;
+    overflow-y: auto;
+    max-height: 84.4vh;
+    line-height: 1.5;
+}
+
+.title {
+    position: absolute;
+    left: 1%;
+    right: 32.5%;
+    top: 1%;
+    border: 4px double black;
+    height: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.title > h1 {
+    margin: 0;
+}
+
+#hitler {
+    position: absolute;
+    top: 1%;
+    left: 70%;
+    width: 28%;
+    text-align: center;
+    border: 1px solid black;
+    box-sizing: border-box;
+    padding: 10px;
+}
+
+#hitler img {
+    max-width: 100%;
+    height: auto;
+}
+
+#rally_1936 {
+    position: absolute;
+    top: 58%;
+    left: 70%;
+    width: 28%;
+    text-align: center;
+    border: 1px solid black;
+    box-sizing: border-box;
+    padding: 10px;
+}
+
+#rally_1936 img {
+    max-width: 100%;
+    height: auto;
+}
+
+hr {
+    width: 96%;
+    border: 1px solid black;
+    margin: 10px auto;
+}
